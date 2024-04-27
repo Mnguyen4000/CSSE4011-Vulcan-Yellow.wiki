@@ -5,7 +5,7 @@ The project requires the users to construct and integrate a network of bluetooth
 
 
 # System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/b4ebbadb-d0a5-4a23-b1ba-81ca67e4e92c)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/fd1496a1-2add-48fd-898f-f380c8fd6eea)
 
 
 # Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
