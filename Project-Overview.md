@@ -5,7 +5,7 @@ The project requires the users to construct and integrate a network of bluetooth
 
 
 # System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
-
+![](https://imgur.com/co1ejc0)
 
 # Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
 The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via bluetooth advertising.
