@@ -12,7 +12,7 @@ The pair of thingy52 will use their air quality sensors (CCS811) to detect and t
 The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
 
 # Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
-
+![](file:///D:/Desktop/MSG%20Protocol%20Diagram%20Peripherals.png)
 
 # Algorithms schemes used- e.g. Machine learning approaches
 
