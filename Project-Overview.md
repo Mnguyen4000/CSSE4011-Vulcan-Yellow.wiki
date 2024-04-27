@@ -12,11 +12,11 @@ The pair of thingy52 will use their air quality sensors (CCS811) to detect and t
 The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
 
 # Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/28d205ce-13ab-4f0c-8a07-d7da57331c5b)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a04a2857-4961-463d-91f0-b3f72256d314)
 
 # Algorithms schemes used- e.g. Machine learning approaches
 
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/614217b0-9e80-48b3-9bca-1e504fd4549e)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/7f756d80-c86a-4cec-9512-b40ccbb3085e)
 
 # DIKW Pyramid abstraction. Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to.
 
