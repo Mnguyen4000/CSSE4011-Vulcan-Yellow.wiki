@@ -5,7 +5,6 @@ The project requires the users to construct and integrate a network of bluetooth
 
 
 # System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/24dc01d7-8539-44da-b90d-c1c1232693fd)
 
 
 # Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
@@ -13,7 +12,7 @@ The pair of thingy52 will use their air quality sensors (CCS811) to detect and t
 The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
 
 # Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
-![](file:///D:/Desktop/MSG%20Protocol%20Diagram%20Peripherals.png)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/28d205ce-13ab-4f0c-8a07-d7da57331c5b)
 
 # Algorithms schemes used- e.g. Machine learning approaches
 
