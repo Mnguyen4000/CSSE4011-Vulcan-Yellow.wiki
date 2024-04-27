@@ -16,6 +16,7 @@ The SEN54 will be equiped with its own VOC sensors to transmit the data to the b
 
 # Algorithms schemes used- e.g. Machine learning approaches
 
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/614217b0-9e80-48b3-9bca-1e504fd4549e)
 
 # DIKW Pyramid abstraction. Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to.
 
