@@ -22,9 +22,13 @@ Figure 4, Flowchart of the PC Software Implementation
 
 
 
-# Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
+# Wireless Network Communication
 
 The design will be using a **bluetooth mesh communication** to talk between the thingy52 and the nrf52840dk board. The thingy52 will transmit their own sensor data as bluetooth advertisements, whilst also scanning for any other thingy52 weather stations. If it detects the signal of a thingy52, it will relay the same messages as other thingy52 to the base node. This will allow for further distance communications with the bluetooth devices as not all stations need to be in proximity of the base node to gather all the data.
+
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/cd19226e-0611-4076-8e9b-51c4d246a887)
+
+The bluetooth messaging protocol will be formatted using the iBeacon protocol where it allows 4 bytes of data to be transmitted between devices. To transmit the information between devices, two packets will be sent out, the first being the type of data being transmitted, then the data information for that specified sensor.
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/dfcb3392-9f09-410a-908a-d5dca2506fc2)
 
