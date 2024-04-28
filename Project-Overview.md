@@ -3,15 +3,19 @@ The project requires the users to construct and integrate a network of bluetooth
 
 # System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/d20457f5-c5a4-430f-978d-6bcd8f9ea94e)
+
 Figure 1, Flowchart of the NRF52840dk board Software Implementation
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/1d011f0c-e406-49da-b9e2-ed57f79aa15c)
+
 Figure 2, Flowchart of the Thingy52 Software Implementation
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a08afa4f-40db-4522-a11c-6fc32be44ad9)
+
 Figure 3, Block Diagram of the Hardware Implementation
 
 ![pc flowchart](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/d8f5b822-1cdf-4359-9cdc-308385bcedc6)
+
 Figure 4, Flowchart of the PC Software Implementation
 
 
