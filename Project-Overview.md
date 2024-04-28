@@ -1,12 +1,13 @@
 # Project and Scenario Description
 The project requires the users to construct and integrate a network of bluetooth devices to measure the air quality and to act as a weather station. This would be done through the use of 3 nodes, each having the capability to measure the air quality. The task will be using 2 Thingy52 and 1 SEN54 to detect the air quality. It will involve integrating the systems together to get valueable data on the current weather conditions and will be displayed on a web dashboard viewer for ease of access.
 
-# System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
-
+# System Overview
+## Hardware Architecture- block diagram of the system
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a08afa4f-40db-4522-a11c-6fc32be44ad9)
 
 Figure 1, Block Diagram of the Hardware Implementation
 
+## Top-level flowchart of software implementation (mote and PC)
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/d20457f5-c5a4-430f-978d-6bcd8f9ea94e)
 
 Figure 2, Flowchart of the NRF52840dk board Software Implementation
