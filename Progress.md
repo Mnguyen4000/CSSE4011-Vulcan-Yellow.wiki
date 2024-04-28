@@ -19,3 +19,7 @@ Therefore, the thingy52 is transmitting the data correctly.
 
 # Base Node Receiving Code (Date: 28/04/2024)
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/ae518cd6-c132-4b57-ac5c-2c0a680b149f)
+
+After adding a printk statement, we can see that the nrf52840dk board does receive and decipher the thingy52 bluetooth code fine.
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3cac16c0-dd0a-42ca-9d66-b91923b9426b)
+
