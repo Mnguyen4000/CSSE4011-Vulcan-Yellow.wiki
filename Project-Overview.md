@@ -9,10 +9,6 @@ The project requires the users to construct and integrate a network of bluetooth
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a08afa4f-40db-4522-a11c-6fc32be44ad9)
 
 
-# Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
-The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via bluetooth advertising.
-The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
-
 # Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a04a2857-4961-463d-91f0-b3f72256d314)
