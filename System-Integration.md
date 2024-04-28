@@ -1,1 +1,2 @@
-d
+The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via bluetooth advertising.
+The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
