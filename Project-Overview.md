@@ -49,7 +49,7 @@ The project requires the users to construct and integrate a network of bluetooth
 
 # Sytem Integration
 The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via bluetooth advertising.
-The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection.
+The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection. The base node will be connected to the PC software via serial interface transmitting messages in JSON format.
 
 
 # DIKW Pyramid abstraction. Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to.
