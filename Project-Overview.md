@@ -3,6 +3,21 @@ The project requires the users to construct and integrate a network of bluetooth
 
 # at least 5 Key Performance Indicators- how is the ’success’ of the project measured?
 
+## 1. Mesh Network Connectivity: 
+This KPI measures the successful establishment and maintenance of Bluetooth Mesh connections between the air quality monitoring stations and the base node. It ensures that all stations are interconnected and capable of transmitting data within the network.
+
+## 2. Data Transmission Reliability: 
+This KPI assesses the reliability of data transmission within the network, measuring factors such as packet loss rate and data latency. It ensures that air quality and weather data collected by the sensors are accurately transmitted to the base node without significant delays or data loss.
+
+## 3. Real-time Data Visualization: 
+This KPI evaluates the responsiveness and accuracy of the web dashboard viewer in displaying real-time air quality and weather data collected from the monitoring stations. It measures the time taken for updated data to be reflected on the dashboard, providing stakeholders with timely information for decision-making.
+
+## 4. Node Health Monitoring: 
+This KPI focuses on monitoring the health and status of individual monitoring nodes within the network. It tracks parameters such as battery levels, sensor functionality, and connectivity status to ensure that all nodes are operational and contributing to the data collection process.
+
+## 5. User Engagement and Feedback: 
+This KPI assesses the level of engagement and satisfaction of users with the web dashboard viewer. It includes metrics such as user interactions, feedback submissions, and feature requests, providing insights into user preferences and areas for improvement in the dashboard interface and functionality.
+
 
 # System Overview (Hardware Architecture- block diagram of the system, Top-level flowchart of software implementation (mote and PC).
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/d20457f5-c5a4-430f-978d-6bcd8f9ea94e)
