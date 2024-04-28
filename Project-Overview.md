@@ -8,7 +8,8 @@ The project requires the users to construct and integrate a network of bluetooth
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a08afa4f-40db-4522-a11c-6fc32be44ad9)
 
-[milestone flow chart.pdf](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/files/15140699/milestone.flow.chart.pdf)
+![pc flowchart](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/d8f5b822-1cdf-4359-9cdc-308385bcedc6)
+
 
 
 # Wireless Network Communication or IoT protocols/Web dashboards- e.g. What is the network topology or IoT protocols used? What protocols are used and how?, What sort of data rate is required? You must also include a message protocol diagram.
