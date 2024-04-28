@@ -70,19 +70,18 @@ The pair of thingy52 will use their air quality sensors (CCS811) to detect and t
 The SEN54 will be equipped with its own VOC sensors to transmit the data to the base node through a uart connection. The base node will be connected to the PC software via serial interface transmitting messages in JSON format.
 
 
-# DIKW Pyramid abstraction. Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to.
+# DIKW Pyramid Abstraction
 
 ## Data:
 The data that will be extract from the project will be the immediate air quality of the vicinity. It will measure the CO2 levels and volatile organic compounds.
 
 ## Information:
+The CCS811 has a TVOC range of 0 to 1187 parts per billion (ppb) and a CO2 range of 400 to 8192 parts per million (ppm).
+
+## Knowledge:
 Volatile organic compounds are man-made chemicals such as Formaldehyde, which forms in the atmosphere by heating plastics, or Methylene chloride which is present in paint removers, and other flame retardant chemicals. By detecting the atmosphere's VOC levels, we will be able to evaluate if the atmosphere is at a safe level.
 
 Carbon Dioxide is molecule which traps heats in our atmosphere, and is therefore an important green house gas but can also aid global warming. The effects of Carbon Dioxide poisoning are also deadly if exposed in close proximity to it for too long. This would include having headaches, drowsiness and eventual death if the subject does not remove themselves from the vicinity.
-
-## Knowledge:
-
-
 
 ## Wisdom:
 
