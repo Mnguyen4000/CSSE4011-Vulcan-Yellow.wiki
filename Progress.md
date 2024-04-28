@@ -17,3 +17,5 @@ The data of the second packet of the ibeacon protocol is "0001"
 
 Therefore, the thingy52 is transmitting the data correctly.
 
+# Base Node Receiving Code (Date: 28/04/2024)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/ae518cd6-c132-4b57-ac5c-2c0a680b149f)
