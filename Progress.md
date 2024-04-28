@@ -1,6 +1,6 @@
 List the current progress made in the project (must be kept up to date, as the project progresses).
 
-`class WeatherSensor:
+``class WeatherSensor:
     def __init__(self, sensor_id):
         self.sensor_id = sensor_id
 
@@ -53,4 +53,4 @@ List the current progress made in the project (must be kept up to date, as the p
     synced_data = synchronize_data(sensor_data)
 
     # Output synchronized data
-    print(json.dumps(synced_data, indent=2))`
+    print(json.dumps(synced_data, indent=2))``
