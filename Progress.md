@@ -3,7 +3,11 @@ List the current progress made in the project (must be kept up to date, as the p
 # Time synchronisation data fusion algorithm prototype (Date: 28/04/2024)
 ![timesync code](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/606787ba-9a79-4816-b277-6af4ea59781e)
 
-# Wireshark Picking up Bluetooth Signals (Date: 28/04/2024)
+# Thingy52 Bluetooth Packets Signals (Date: 28/04/2024)
+
+The code for the data structuring for the ibeacon bluetooth packets, it first sends the type of information and from which device (ranging between 1 and 2). Then it follows up with the sensor's data.
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/e799587b-9fa8-4805-9c37-d785abebe8c6)
+
 
 The data of the first packet of the ibeacon protocol is "VOC1"
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/547dcfc8-2b28-47a5-adef-2e039e5b2900)
