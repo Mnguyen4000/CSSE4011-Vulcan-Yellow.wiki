@@ -66,8 +66,9 @@ Figure 6, Message Protocol Diagram.
 
 
 # System Integration
-The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via Bluetooth advertising.
-The SEN54 will be equipped with its own VOC sensors to transmit the data to the base node through a uart connection. The base node will be connected to the PC software via serial interface transmitting messages in JSON format.
+The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via Bluetooth advertising. Once the Thingy52 are powered on, they will initialise their CCS811 sensors and will constantly output the data for their corresponding sensors. The nrf52840dk board will work similarly where, once powered on, will automatically scan for the Thingy52 and receive their information autonomously.
+
+The SEN54 will be equipped with its own VOC sensors to transmit the data to the base node through a I2C connection. The base node will periodically send the data to the PC through UART connection via the USB cable in JSON format.
 
 
 # DIKW Pyramid Abstraction
