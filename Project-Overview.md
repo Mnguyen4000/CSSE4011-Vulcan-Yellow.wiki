@@ -1,5 +1,5 @@
 # Project and Scenario Description
-The project requires the users to construct and integrate a network of bluetooth devices to measure the air quality and to act as a weather station. This would be done through the use of 3 nodes, each having the capability to measure the air quality. The task will be using 2 Thingy52 and 1 SEN54 to detect the air quality. It will involve integrating the systems together to get valueable data on the current weather conditions and will be displayed on a web dashboard viewer for ease of access.
+The project requires the users to construct and integrate a network of Bluetooth devices to measure the air quality and to act as a weather station. This would be done through the use of 3 nodes, each having the capability to measure the air quality. The task will be using 2 Thingy52 and 1 SEN54 to detect the air quality. It will involve integrating the systems together to get valuable data on the current weather conditions and will be displayed on a web dashboard viewer for ease of access.
 
 # System Overview
 ## Hardware Architecture- block diagram of the system
@@ -24,13 +24,17 @@ Figure 4, Flowchart of the PC Software Implementation
 
 # Wireless Network Communication
 
-The design will be using a **bluetooth mesh communication** to talk between the thingy52 and the nrf52840dk board. The thingy52 will transmit their own sensor data as bluetooth advertisements, whilst also scanning for any other thingy52 weather stations. If it detects the signal of a thingy52, it will relay the same messages as other thingy52 to the base node. This will allow for further distance communications with the bluetooth devices as not all stations need to be in proximity of the base node to gather all the data.
+The design will be using a **Bluetooth mesh communication** to talk between the thingy52 and the nrf52840dk board. The thingy52 will transmit their own sensor data as Bluetooth advertisements, whilst also scanning for any other thingy52 weather stations. If it detects the signal of a thingy52, it will relay the same messages as other thingy52 to the base node. This will allow for further distance communications with the Bluetooth devices as not all stations need to be in proximity of the base node to gather all the data.
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/cd19226e-0611-4076-8e9b-51c4d246a887)
 
-The bluetooth messaging protocol will be formatted using the iBeacon protocol where it allows 4 bytes of data to be transmitted between devices. To transmit the information between devices, two packets will be sent out, the first being the type of data being transmitted, then the data information for that specified sensor.
+Figure 5, The iBeacon Protocol.
+
+The Bluetooth messaging protocol will be formatted using the iBeacon protocol, as shown in Figure 5, where it allows 4 bytes of data to be transmitted between devices. To transmit the information between devices, two packets will be sent out, the first being the type of data being transmitted, then the data information for that specified sensor.
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/dfcb3392-9f09-410a-908a-d5dca2506fc2)
+
+Figure 6, Message Protocol Diagram.
 
 # Algorithm Scheme: Data Fusion with Time Synchronization
 
@@ -61,9 +65,9 @@ The bluetooth messaging protocol will be formatted using the iBeacon protocol wh
 - Output the fused sensor data to web dashboard viewer.
 
 
-# Sytem Integration
-The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via bluetooth advertising.
-The SEN54 will be equiped with its own VOC sensors to transmit the data to the base node through a uart connection. The base node will be connected to the PC software via serial interface transmitting messages in JSON format.
+# System Integration
+The pair of thingy52 will use their air quality sensors (CCS811) to detect and then relay the information onto the base node (nrf52840dk_nrf52840) via Bluetooth advertising.
+The SEN54 will be equipped with its own VOC sensors to transmit the data to the base node through a uart connection. The base node will be connected to the PC software via serial interface transmitting messages in JSON format.
 
 
 # DIKW Pyramid abstraction. Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to.
@@ -72,9 +76,9 @@ The SEN54 will be equiped with its own VOC sensors to transmit the data to the b
 The data that will be extract from the project will be the immediate air quality of the vicinity. It will measure the CO2 levels and volatile organic compounds.
 
 ## Information:
-Volatile organic compounds are man-made chemicals such as Formaldehyde, which forms in the atmosphere by heating plastics, or Methylen chloride which is present in paint removers, and other flame retardant chemicals. By detecting the atmosphere's VOC levels, we will be able to evaluate if the atmosphere is at a safe level.
+Volatile organic compounds are man-made chemicals such as Formaldehyde, which forms in the atmosphere by heating plastics, or Methylene chloride which is present in paint removers, and other flame retardant chemicals. By detecting the atmosphere's VOC levels, we will be able to evaluate if the atmosphere is at a safe level.
 
-Carbon Dioxide is molecule which traps heats in our atmosphere, and is therefore an important green house gas but can also aid global warming. The effects of Carbon Dioxide poisoning are also deadly if exposed in close proximity to it for too long. This would include having headaches, drowsiness and eventual death if the subject does not remove themself from the vicinity.
+Carbon Dioxide is molecule which traps heats in our atmosphere, and is therefore an important green house gas but can also aid global warming. The effects of Carbon Dioxide poisoning are also deadly if exposed in close proximity to it for too long. This would include having headaches, drowsiness and eventual death if the subject does not remove themselves from the vicinity.
 
 ## Knowledge:
 
@@ -82,4 +86,4 @@ Carbon Dioxide is molecule which traps heats in our atmosphere, and is therefore
 
 ## Wisdom:
 
-By acquiring the information of the air quality, we can determine if atmosphere is at a safe level soley through technological means instead of sampling the air and testing it through chemicals. It will allow us to get an almost instantanous value in which we can access at a safe remote distance. For example this could help in environments such as mines, where they could keep a constant reading to let the workers know if the levels reach a dangerous level. Another example could be in more pollutant cities where they take data periodically and compare it with previous data to keep a constant track of the pollution levels.
+By acquiring the information of the air quality, we can determine if atmosphere is at a safe level solely through technological means instead of sampling the air and testing it through chemicals. It will allow us to get an almost instantaneous value in which we can access at a safe remote distance. For example this could help in environments such as mines, where they could keep a constant reading to let the workers know if the levels reach a dangerous level. Another example could be in more pollutant cities where they take data periodically and compare it with previous data to keep a constant track of the pollution levels.
