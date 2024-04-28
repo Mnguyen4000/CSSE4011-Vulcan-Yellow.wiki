@@ -18,7 +18,33 @@ The project requires the users to construct and integrate a network of bluetooth
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/7f756d80-c86a-4cec-9512-b40ccbb3085e)
 
-# Algorithms schemes used- e.g. Machine learning approaches
+# Algorithm Scheme: Data Fusion with Time Synchronization
+
+## Initialization
+- Initialize variables:
+  - `sensor_data`: An empty dictionary to store sensor data.
+  - `reference_time`: Variable to store the reference time for time synchronization.
+
+## Sensor Data Collection
+- For each sensor:
+  - Collect sensor data including temperature, humidity, TVOC, air pressure, and timestamp.
+  - Store the data in the `sensor_data` dictionary.
+
+## Time Synchronization
+- For each sensor data in `sensor_data`:
+  - Extract the timestamp from the data.
+  - If `reference_time` is None:
+    - Set `reference_time` to the timestamp of the first sensor data.
+  - Calculate the time difference between the current timestamp and `reference_time`.
+  - Adjust the timestamp of the sensor data using the time difference.
+
+## Data Fusion
+- For each synchronized sensor data:
+     - Merge data into synced_data dictionary using timestamp as key.
+     - Handle conflicts if multiple sensors report data for same timestamp.
+
+## Output
+- Output the fused sensor data to web dashboard viewer.
 
 
 # Sytem Integration
