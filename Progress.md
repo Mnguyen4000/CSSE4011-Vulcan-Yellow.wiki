@@ -23,7 +23,7 @@ Therefore, the thingy52 is transmitting the data correctly.
 After adding a printk statement, we can see that the nrf52840dk board does receive and decipher the thingy52 bluetooth code fine.
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3cac16c0-dd0a-42ca-9d66-b91923b9426b)
 
-# Mobile nodes receive other mobile node information and relay it
+# Mobile nodes receive other mobile node information and relaying it (Date: 01/05/2024)
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/769a0553-8878-4a86-9ea7-814daafbbe74)
 The format was swapped from iBeacon to EddyStone to allow for more information to be conveyed through a single packet.
 * In this case, the information being conveyed is THINGY2, V, 2, 0002. 
