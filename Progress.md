@@ -23,3 +23,21 @@ Therefore, the thingy52 is transmitting the data correctly.
 After adding a printk statement, we can see that the nrf52840dk board does receive and decipher the thingy52 bluetooth code fine.
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3cac16c0-dd0a-42ca-9d66-b91923b9426b)
 
+# Mobile nodes receive other mobile node information and relay it
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/769a0553-8878-4a86-9ea7-814daafbbe74)
+The format was swapped from iBeacon to EddyStone to allow for more information to be conveyed through a single packet.
+* In this case, the information being conveyed is THINGY2, V, 2, 0002. 
+* Meaning that the device that the info is coming from is the THINGY52 (device 2)
+* The 'V' corresponds to the type of data being in the packet, in this case is the TVOC.
+* The '2' corresponds to the device which the information belongs to (in this case would be THINGY52 (device 2).
+* And the last 4 characters would be the data, in this case, 0002 ppm for the TVOC.
+
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/817225c7-b1bd-4490-9b0d-4a7d477f4d9c)
+This is an example where the THINGY52 (device 2) is relaying the info for THINGY52 (device 1)
+* In this case, the information being conveyed is THINGY2, V, 1, 0234. 
+* Meaning that the device that the info is coming from is the THINGY52 (device 2)
+* The 'V' corresponds to the type of data being in the packet, in this case is the TVOC.
+* The '1' corresponds to the device which the information belongs to (in this case would be THINGY52 (device 1).
+* And the last 4 characters would be the data, in this case, 0234 ppm for the TVOC.
+
+
