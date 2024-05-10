@@ -41,5 +41,5 @@ This is an example where the THINGY52 (device 2) is relaying the info for THINGY
 * And the last 4 characters would be the data, in this case, 0234 ppm for the TVOC.
 
 # Base Node JSON decoding and time synchronisation completed (Date: 06/05/2024)
-
-
+Able to receive sensor data from NRF, process and synchronise clocks for each sensor.
+![json py](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/913cedf6-5be7-4069-8996-86a18c21234d)
