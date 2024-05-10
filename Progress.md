@@ -43,3 +43,12 @@ This is an example where the THINGY52 (device 2) is relaying the info for THINGY
 # Base Node JSON decoding and time synchronisation completed (Date: 06/05/2024)
 Able to receive sensor data from NRF, process and synchronise clocks for each sensor.
 ![json py](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/913cedf6-5be7-4069-8996-86a18c21234d)
+
+# Database working (Date: 07/05/2024)
+Can upload json data to local database via flask.
+![database](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/237c51a0-8353-4ad1-8a89-c1c7e4725bd5)
+
+# Dashboard viewer complete (Date: 10/05/2024)
+Sensor dashboard viewer with live updates complete
+![dashboard](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/4f72f373-ef1d-4fd8-bb86-598fdda11d3a)
+
