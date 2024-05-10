@@ -40,4 +40,6 @@ This is an example where the THINGY52 (device 2) is relaying the info for THINGY
 * The '1' corresponds to the device which the information belongs to (in this case would be THINGY52 (device 1).
 * And the last 4 characters would be the data, in this case, 0234 ppm for the TVOC.
 
+# Base Node JSON decoding and time synchronisation completed (Date: 06/05/2024)
+
 
