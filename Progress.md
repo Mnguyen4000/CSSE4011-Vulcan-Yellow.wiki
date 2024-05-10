@@ -46,6 +46,7 @@ Able to receive sensor data from NRF, process and synchronise clocks for each se
 
 # Database working (Date: 07/05/2024)
 Can upload json data to local database via flask.
+
 ![database](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/237c51a0-8353-4ad1-8a89-c1c7e4725bd5)
 
 # Dashboard viewer complete (Date: 10/05/2024)
