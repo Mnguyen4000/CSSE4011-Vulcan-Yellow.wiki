@@ -37,16 +37,17 @@ The Bluetooth messaging protocol will be formatted using the Eddystone UUID prot
 Figure 6, Message Protocol Diagram.
 
 The formatting of the 6 byte instance includes:
-Byte 6, Indicates the sensor type.
+
+**Byte 6, Indicates the sensor type.**
 * 'V' : TVOC Sensor
 * 'T' : Temperature Sensor
 * 'H' : Humidity Sensor
 
-Byte 5, Displays the Device ID of the Thingy52 the sensor data belongs to.
+**Byte 5, Displays the Device ID of the Thingy52 the sensor data belongs to.**
 
 It ranges from 1 to 9, but as of this project, it will only use 1 and 2 due to only having 2 Thingy52.
 
-Byte 4 to 1, Sensor Data
+**Byte 4 to 1, Sensor Data.**
 
 These four bytes will be used to transmit the actual data from the sensors.
 
