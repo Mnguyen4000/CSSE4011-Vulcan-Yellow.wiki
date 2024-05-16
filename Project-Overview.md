@@ -26,15 +26,28 @@ Figure 4, Flowchart of the PC Software Implementation
 
 The design will be using a **Bluetooth mesh communication** to talk between the thingy52 and the nrf52840dk board. The thingy52 will transmit their own sensor data as Bluetooth advertisements, whilst also scanning for any other thingy52 weather stations. If it detects the signal of a thingy52, it will relay the same messages as other thingy52 to the base node. This will allow for further distance communications with the Bluetooth devices as not all stations need to be in proximity of the base node to gather all the data.
 
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/cd19226e-0611-4076-8e9b-51c4d246a887)
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/4e54a830-ea62-4f2f-bea3-c5eb87019bf0)
 
-Figure 5, The iBeacon Protocol.
+Figure 5, Different Types of BLE Protocols.
 
-The Bluetooth messaging protocol will be formatted using the iBeacon protocol, as shown in Figure 5, where it allows 4 bytes of data to be transmitted between devices. To transmit the information between devices, two packets will be sent out, the first being the type of data being transmitted, then the data information for that specified sensor.
+The Bluetooth messaging protocol will be formatted using the Eddystone UUID protocol, as shown in Figure 5, where it allows 10 bytes for its name space ID and 6 bytes for the instance ID. The formatting of the data transfers between each mobile node will include its own unique ID for the name space ID, and the sensor data information in its instance ID. With this format, information about the data and the sender of that data can be established for meshing.
 
-![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/dfcb3392-9f09-410a-908a-d5dca2506fc2)
-
+![Protocol Diagram Proj drawio](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3ce7b96a-77d9-4456-ad4b-0ccbcb91c124)
 Figure 6, Message Protocol Diagram.
+
+The formatting of the 6 byte instance includes:
+Byte 6, Indicates the sensor type.
+* 'V' : TVOC Sensor
+* 'T' : Temperature Sensor
+* 'H' : Humidity Sensor
+
+Byte 5, Displays the Device ID of the Thingy52 the sensor data belongs to.
+
+It ranges from 1 to 9, but as of this project, it will only use 1 and 2 due to only having 2 Thingy52.
+
+Byte 4 to 1, Sensor Data
+
+These four bytes will be used to transmit the actual data from the sensors.
 
 # Algorithm Scheme: Data Fusion with Time Synchronization
 
