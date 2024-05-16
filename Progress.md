@@ -53,3 +53,6 @@ Can upload json data to local database via flask.
 Sensor dashboard viewer with live updates complete
 ![dashboard](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/4f72f373-ef1d-4fd8-bb86-598fdda11d3a)
 
+# JSON Formatting outputting correctly and all sensors are transmitting (Date: 16/05/2024)
+All the sensors transmit onto the base node correctly with calibration offset to get more accurate readings from the THINGY52 and the SEN54 is transmitting correctly.
+![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/ea14a024-5bff-4f5f-bf32-e3ac98592752)
