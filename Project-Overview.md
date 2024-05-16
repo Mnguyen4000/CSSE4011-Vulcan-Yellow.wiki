@@ -30,7 +30,7 @@ The design will be using a **Bluetooth mesh communication** to talk between the 
 
 **Figure 5, Different Types of BLE Protocols.**
 
-The Bluetooth messaging protocol will be formatted using the Eddystone UUID protocol, as shown in Figure 5, where it allows 10 bytes for its name space ID and 6 bytes for the instance ID. The formatting of the data transfers between each mobile node will include its own unique ID for the name space ID, and the sensor data information in its instance ID. With this format, information about the data and the sender of that data can be established for meshing.
+The Bluetooth messaging protocol will be formatted using the **Eddystone UUID protocol**, as shown in Figure 5, where it allows 10 bytes for its name space ID and 6 bytes for the instance ID. The formatting of the data transfers between each mobile node will include its own unique ID for the name space ID, and the sensor data information in its instance ID. With this format, information about the data and the sender of that data can be established for meshing.
 
 ![Protocol Diagram Proj drawio](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3ce7b96a-77d9-4456-ad4b-0ccbcb91c124)
 
@@ -45,7 +45,7 @@ The formatting of the 6 byte instance includes:
 
 **Byte 5, Displays the Device ID of the Thingy52 the sensor data belongs to.**
 
-It ranges from 1 to 9, but as of this project, it will only use 1 and 2 due to only having 2 Thingy52.
+It ranges from 1 to 9, but as of this project, it will only use 1 and 2 due to only having 2 modules of the Thingy52.
 
 **Byte 4 to 1, Sensor Data.**
 
