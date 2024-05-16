@@ -5,20 +5,20 @@ The project requires the users to construct and integrate a network of Bluetooth
 ## Hardware Architecture- block diagram of the system
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/a08afa4f-40db-4522-a11c-6fc32be44ad9)
 
-Figure 1, Block Diagram of the Hardware Implementation
+**Figure 1, Block Diagram of the Hardware Implementation**
 
 ## Top-level flowchart of software implementation (mote and PC)
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/d20457f5-c5a4-430f-978d-6bcd8f9ea94e)
 
-Figure 2, Flowchart of the NRF52840dk board Software Implementation
+**Figure 2, Flowchart of the NRF52840dk board Software Implementation**
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/1d011f0c-e406-49da-b9e2-ed57f79aa15c)
 
-Figure 3, Flowchart of the Thingy52 Software Implementation
+**Figure 3, Flowchart of the Thingy52 Software Implementation**
 
 ![pc flowchart](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/167829376/d8f5b822-1cdf-4359-9cdc-308385bcedc6)
 
-Figure 4, Flowchart of the PC Software Implementation
+**Figure 4, Flowchart of the PC Software Implementation**
 
 
 
@@ -28,13 +28,13 @@ The design will be using a **Bluetooth mesh communication** to talk between the 
 
 ![image](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/4e54a830-ea62-4f2f-bea3-c5eb87019bf0)
 
-Figure 5, Different Types of BLE Protocols.
+**Figure 5, Different Types of BLE Protocols.**
 
 The Bluetooth messaging protocol will be formatted using the Eddystone UUID protocol, as shown in Figure 5, where it allows 10 bytes for its name space ID and 6 bytes for the instance ID. The formatting of the data transfers between each mobile node will include its own unique ID for the name space ID, and the sensor data information in its instance ID. With this format, information about the data and the sender of that data can be established for meshing.
 
 ![Protocol Diagram Proj drawio](https://github.com/Mnguyen4000/CSSE4011-Vulcan-Yellow/assets/98261443/3ce7b96a-77d9-4456-ad4b-0ccbcb91c124)
 
-Figure 6, Message Protocol Diagram.
+**Figure 6, Message Protocol Diagram.**
 
 The formatting of the 6 byte instance includes:
 
